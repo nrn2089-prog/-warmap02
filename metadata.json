@@ -1,0 +1,6 @@
+{
+  "name": "WarMap Studio AI",
+  "description": "An advanced interactive map editor for creating cinematic historical, geographic, and military tactical videos. Design military movements, arrows, timeline effects, and generate campaign scenarios with Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
